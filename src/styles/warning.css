@@ -1,0 +1,56 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #02050bd9;
+  backdrop-filter: blur(8px);
+}
+
+.warning {
+  width: min(420px, 90%);
+  padding: 35px;
+  text-align: center;
+  background: #0b111b;
+  border: 1px solid #7b2833;
+  border-radius: 18px;
+  box-shadow: 0 0 60px #ff304033;
+}
+
+.warning-icon {
+  width: 58px;
+  height: 58px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #391018;
+  border: 2px solid #ff4b5b;
+  color: #ff5968;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.warning h2 {
+  margin: 20px 0 10px;
+  color: #ff6472;
+  font-size: 20px;
+}
+
+.warning p {
+  color: #8191a4;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.warning button {
+  margin-top: 15px;
+  padding: 11px 20px;
+  border: 1px solid #ff4e5d;
+  border-radius: 9px;
+  background: #351017;
+  color: #ff6975;
+  cursor: pointer;
+}

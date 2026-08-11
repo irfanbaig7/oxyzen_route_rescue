@@ -1,0 +1,49 @@
+.controls {
+  max-width: 1500px;
+  margin: 15px auto;
+  display: flex;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.controls button:hover {
+  transform: translateY(-2px);
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.supply {
+  background: #063442;
+  border: 1px solid #20cfe9;
+  color: #5eeaff;
+  box-shadow: 0 0 20px #20d5ff1a;
+}
+
+.pause {
+  background: #241c07;
+  border: 1px solid #e9b220;
+  color: #ffd35e;
+}
+
+.reset {
+  background: #0d1b2a;
+  border: 1px solid #263d54;
+  color: #9db0c4;
+}
+
+@media (max-width: 600px) {
+  .controls {
+    flex-direction: column;
+  }
+}

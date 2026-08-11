@@ -1,0 +1,58 @@
+.stats {
+  max-width: 1500px;
+  margin: 0 auto 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.stat {
+  padding: 15px 18px;
+  background: #08131f;
+  border: 1px solid #1b2c3e;
+  border-radius: 14px;
+}
+
+.stat span {
+  color: #64788d;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 19px;
+}
+
+.green {
+  color: #61e6a0;
+}
+
+.cyan {
+  color: #60dfff;
+}
+
+.red {
+  color: #ff5968;
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 12px 14px;
+  }
+
+  .stat strong {
+    font-size: 16px;
+  }
+}

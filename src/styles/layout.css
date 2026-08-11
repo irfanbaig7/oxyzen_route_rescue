@@ -1,0 +1,11 @@
+/* Shared wrapper used directly by App.jsx (the map-card section). */
+
+.map-card {
+  max-width: 1500px;
+  margin: auto;
+  overflow: hidden;
+  background: #07121e;
+  border: 1px solid #1b2c3e;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px #0008;
+}

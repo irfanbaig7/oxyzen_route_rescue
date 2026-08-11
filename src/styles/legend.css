@@ -1,0 +1,50 @@
+.legend {
+  display: flex;
+  gap: 25px;
+  padding: 15px 20px;
+  border-top: 1px solid #172839;
+  color: #718499;
+  font-size: 10px;
+  flex-wrap: wrap;
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legend i {
+  display: inline-block;
+  width: 20px;
+  height: 4px;
+  border-radius: 10px;
+}
+
+.normal {
+  background: #31546f;
+}
+
+.route-color {
+  background: #42ddff;
+  box-shadow: 0 0 8px #42ddff;
+}
+
+.fire-color {
+  background: #ff4353;
+}
+
+.icu-color {
+  width: 9px !important;
+  height: 9px !important;
+  border-radius: 50% !important;
+  background: #4ee59b;
+}
+
+@media (max-width: 600px) {
+  .legend {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 12px 14px;
+  }
+}

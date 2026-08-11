@@ -1,0 +1,31 @@
+.event {
+  max-width: 1500px;
+  margin: auto;
+  padding: 15px 18px;
+  background: #08131f;
+  border: 1px solid #1b2c3e;
+  border-radius: 14px;
+}
+
+.event-title {
+  margin-bottom: 8px;
+  color: #56ddff;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.event p {
+  margin: 0;
+  color: #67e5a2;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.event p span {
+  margin-right: 8px;
+}
+
+.event small {
+  color: #61758b;
+  font-size: 9px;
+}

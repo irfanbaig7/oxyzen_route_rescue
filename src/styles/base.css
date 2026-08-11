@@ -1,0 +1,29 @@
+/* Global reset + page-level background. Imported once in main.jsx. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #050b14;
+  color: #eaf2f9;
+  font-family: Inter, Arial, sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 28px;
+  background: radial-gradient(circle at 70% 0%, #102b42 0, transparent 35%),
+    #050b14;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+}
